@@ -1,0 +1,1 @@
+news.js의 posts 배열에 게시물을 추가합니다. type은 NEWS 또는 NOTICE, date는 YYYY-MM-DD, source는 언론사, group은 LUCEN INVEST 또는 이름, title은 제목, url은 원문 또는 PDF 상대 경로입니다. 공고는 실제 게시 승인 후 추가하세요.
