@@ -4,7 +4,23 @@
 <head>
 <meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>LUCEN INVEST</title><link href="styles.css" rel="stylesheet"/>
-</head>
+<style>
+.home-vwheel-v12{grid-template-columns:1fr 1.05fr;gap:48px;align-items:center;word-break:keep-all}
+.home-vwheel-v12 .vw-intro h2{font-size:clamp(30px,3.1vw,43px);line-height:1.2;margin-bottom:18px}
+.home-vwheel-v12 .vw-intro p{font-size:16px;line-height:1.75;max-width:550px}
+.home-vwheel-v12 .vw-intro .eyebrow{font-size:13px;line-height:1.5}
+.home-vwheel-v12 .vw-home-lead{font-weight:600;color:#142a3e;margin-bottom:9px}
+.home-vwheel-v12 .vw-home-pillars{display:grid;gap:12px;min-width:0}
+.home-vwheel-v12 .vw-home-pillar{display:grid;grid-template-columns:0.72fr 1.28fr;gap:19px;align-items:center;background:#fff;border:1px solid #e1e4e7;border-left:3px solid #b49760;padding:20px 22px;min-width:0}
+.home-vwheel-v12 .vw-home-pillar:nth-child(2){border-left-color:#6d8a9d}
+.home-vwheel-v12 .vw-home-pillar:nth-child(3){background:#f8f5ef}
+.home-vwheel-v12 .vw-home-en{font-weight:700;color:#8c6b3b;font-size:12px;letter-spacing:.04em;line-height:1.6}
+.home-vwheel-v12 .vw-home-pillar:nth-child(2) .vw-home-en{color:#486479}
+.home-vwheel-v12 .vw-home-pillar h3{font-size:21px;margin:0 0 6px}
+.home-vwheel-v12 .vw-home-pillar p{font-size:15px;line-height:1.5;color:#455361;margin:0}
+@media(max-width:1000px){.home-vwheel-v12{gap:25px}.home-vwheel-v12 .vw-home-pillar{gap:12px;padding:18px 15px}}
+@media(max-width:700px){.home-vwheel-v12{grid-template-columns:1fr;gap:25px}.home-vwheel-v12 .vw-home-pillar{grid-template-columns:1fr;gap:5px}.home-vwheel-v12 .vw-intro h2{font-size:32px}}
+</style></head>
 <body>
 <header class="nav">
 <a class="brand" href="index.html"><img alt="LUCEN INVEST" src="assets/lucen_logo_v14_light.png"/></a>
@@ -51,9 +67,9 @@
 <article class="what-card">
 <div class="what-photo platform-photo"></div>
 <div class="what-body">
-<p class="eyebrow">03 / AI GROWTH FINANCE</p>
+<p class="eyebrow">03 / AI GROWTH PLATFORM</p>
 <h3>V-Wheel</h3><h4>AI Driven Value Flywheel</h4>
-<p>기업분석, Value-Band, AI Review와 사후관리를 하나의 데이터 흐름으로 연결합니다.</p>
+<p>AI 분석과 경영관리, 전문가 연결을 통해 기업의 성장과 투자기관의 의사결정을 지원합니다.</p>
 <a href="vwheel.html">VIEW PLATFORM →</a>
 </div>
 </article>
@@ -65,19 +81,19 @@
 <div><b>2026.04</b><strong>FUND</strong><span>1호 투자조합 결성</span></div>
 </div>
 </section>
-<section class="home-vwheel">
+<section class="home-vwheel home-vwheel-v12">
 <div class="vw-intro">
 <img alt="V-Wheel" src="assets/vwheel_logo_v28_light.png"/>
 <p class="eyebrow">OUR PLATFORM</p>
-<h2>Data to Decision.</h2>
-<p>기업의 데이터를 연결하고 분석하여 투자기회를 발굴하고 가치를 극대화하는 AI 기반 의사결정 플랫폼입니다.</p>
+<h2>Beyond AI.<br/>Together for Growth.</h2>
+<p class="vw-home-lead">스타트업의 경영관리와 투자 유치부터 전문투자기관의 기업 발굴과 검토까지.</p>
+<p>V-Wheel은 AI 분석과 루센인베스트의 전문가 네트워크를 결합한 기업성장 및 투자 플랫폼입니다.</p>
 <a class="outline-gold" href="vwheel.html">V-WHEEL 자세히 보기 →</a>
 </div>
-<div class="vw-preview-grid">
-<figure><img src="assets/vwheel_value_band.jpg"/><figcaption><b>Value-Band</b><span>멀티팩터 기업가치 분석</span></figcaption></figure>
-<figure><img src="assets/vwheel_deal_search.jpg"/><figcaption><b>AI Screening</b><span>유망기업 탐색</span></figcaption></figure>
-<figure><img src="assets/vwheel_ai_review.jpg"/><figcaption><b>AI Review</b><span>AI 기반 검토보고서</span></figcaption></figure>
-<figure><img src="assets/vwheel_investor_dashboard.jpg"/><figcaption><b>Monitoring</b><span>투자기업 사후관리</span></figcaption></figure>
+<div class="vw-home-pillars" aria-label="V-Wheel의 핵심 영역">
+<div class="vw-home-pillar"><span class="vw-home-en">AI INTELLIGENCE</span><div><h3>AI 기반 분석</h3><p>IR 진단 · 기업가치 분석 · 딜 탐색</p></div></div>
+<div class="vw-home-pillar"><span class="vw-home-en">BUSINESS MANAGEMENT</span><div><h3>기업 경영관리</h3><p>재무·주주관리 · 데이터룸 · 포트폴리오 관리</p></div></div>
+<div class="vw-home-pillar"><span class="vw-home-en">EXPERT NETWORK</span><div><h3>전문가 연결</h3><p>기업의 성장 단계에 필요한 루센인베스트 전문가와 연결</p></div></div>
 </div>
 </section>
 <section class="home-fund">

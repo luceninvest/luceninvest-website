@@ -1,33 +1,195 @@
 <!DOCTYPE html>
 
-<html lang="ko"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>V-WHEEL | LUCEN INVEST</title><link href="styles.css" rel="stylesheet"/></head><body><header class="nav inner-nav"><a class="brand" href="index.html"><img alt="LUCEN INVEST" src="assets/lucen_logo_v14_light.png"/></a><nav><a href="about.html">ABOUT</a><a href="business.html">BUSINESS</a><a aria-current="page" href="vwheel.html">V-WHEEL</a><a href="portfolio.html">PORTFOLIO</a><a href="leadership.html">TEAM</a><a href="newsroom.html">NEWSROOM</a><a href="contact.html">CONTACT</a></nav><a class="nav-contact" href="contact.html">CONTACT →</a></header>
-<main class="inner-page">
-<section class="vw-page-hero"><img alt="V-Wheel" src="assets/vwheel_logo_v28_light.png"/><div><h1>V-Wheel</h1><p class="vw-tag">AI Driven Value Flywheel</p><p>기업 데이터를 연결하고 분석하여 투자기회를 발굴하고 가치를 극대화하는 AI 기반 의사결정 플랫폼</p></div></section>
-<section class="vw-product-story">
-<div><p class="eyebrow">WHY V-WHEEL</p><h2>AI가 데이터를 읽고,<br/>사람이 더 나은 결정을 합니다.</h2></div>
-<p>V-Wheel은 투자심사 과정의 반복 업무를 줄이고 기업의 핵심 정보를 구조화해, 투자자와 기업 모두가 더 빠르고 일관된 판단을 내릴 수 있도록 지원합니다.</p>
-</section>
-<section class="vw-features">
-<div><b>데이터 통합</b><span>다양한 데이터를 연결해 하나의 인사이트로</span></div>
-<div><b>AI 분석</b><span>정량·정성 분석을 통한 의사결정 지원</span></div>
-<div><b>딜 소싱</b><span>AI 기반 기업 탐색과 투자기회 발굴</span></div>
-<div><b>성과 관리</b><span>실시간 모니터링과 투자 성과 극대화</span></div>
-</section>
-<section class="vw-showcase">
-<figure><img src="assets/vwheel_landing.jpg"/><figcaption>V-Wheel Landing</figcaption></figure>
-<figure><img src="assets/vwheel_value_band.jpg"/><figcaption>Value-Band</figcaption></figure>
-<figure><img src="assets/vwheel_deal_search.jpg"/><figcaption>AI Deal Search</figcaption></figure>
-<figure><img src="assets/vwheel_ai_review.jpg"/><figcaption>AI Review</figcaption></figure>
-<figure><img src="assets/vwheel_investor_dashboard.jpg"/><figcaption>Investor Dashboard</figcaption></figure>
-</section>
-<section class="vw-lifecycle">
-<div><i>01</i><b>Discover</b><span>기업 발굴</span></div>
-<div><i>02</i><b>Analyze</b><span>기업 분석</span></div>
-<div><i>03</i><b>Value</b><span>Value-Band</span></div>
-<div><i>04</i><b>Review</b><span>AI Review</span></div>
-<div><i>05</i><b>Monitor</b><span>사후관리</span></div>
-</section>
-<div class="center-cta"><a class="gold-btn" href="coming-soon.html">플랫폼 준비중 →</a><p class="cta-note">V-Wheel 서비스는 현재 개발·고도화 중입니다.</p></div>
+<html lang="ko"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>V-WHEEL | LUCEN INVEST</title><link href="styles.css" rel="stylesheet"/><meta name="description" content="V-Wheel: AI 분석, 기업 경영관리와 루센인베스트의 전문가 네트워크를 연결하는 기업성장 및 투자 플랫폼."/><style>
+
+/* V-Wheel introduction — scoped to this page only */
+.vw-launch{--vw-gold:#8c6b3b;--vw-navy:#142a3e;--vw-ink:#243c50;--vw-soft:#f6f7f8;--vw-border:#e0e4e8;color:var(--vw-navy);word-break:keep-all;overflow-wrap:break-word}
+.vw-launch p{line-height:1.75;color:#455361}
+.vw-launch>section{padding:54px max(5vw,calc((100vw - 1240px)/2))}
+.vw-launch h1{font-size:clamp(34px,4.0vw,54px);line-height:1.2;letter-spacing:-.045em;margin:20px 0 16px}
+.vw-launch h2{font-size:clamp(25px,2.4vw,32px);letter-spacing:-.035em;line-height:1.35;margin:0 0 10px}
+.vw-launch h3{font-size:19px;line-height:1.4;margin:0 0 6px}
+.vw-launch .eyebrow{font-size:13px;margin:0 0 10px;color:var(--vw-gold)}
+.vw-launch .vw-hero{display:grid;grid-template-columns:1fr 1.06fr;gap:56px;align-items:center;padding-top:64px;padding-bottom:64px;background:linear-gradient(110deg,#fff 42%,#f6f7f8)}
+.vw-hero-logo{width:265px;height:auto;margin:0 0 22px}
+.vw-hero-text>p:not(.eyebrow){max-width:560px;font-size:17px;margin-bottom:22px}
+.vw-launch .vw-btn{display:inline-flex;align-items:center;justify-content:center;gap:28px;background:#8c6b3b;border:1px solid #8c6b3b;color:white;padding:13px 22px;font-size:15px;line-height:1.5;font-weight:700;white-space:nowrap;transition:background .2s}
+.vw-launch .vw-btn:hover{background:#6e512b;border-color:#6e512b;color:white}
+.vw-btn .arrow{font-size:19px;line-height:1}
+.vw-hero-art{position:relative;overflow:hidden;min-width:0;background:linear-gradient(135deg,#18354d,#102739 80%);padding:30px;border-radius:4px;color:#fff;box-shadow:0 20px 45px #142a3e18}
+.vw-hero-art::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 48%,#6384a023,transparent 68%),repeating-linear-gradient(90deg,transparent 0,transparent 71px,#ffffff08 72px),repeating-linear-gradient(0deg,transparent 0,transparent 71px,#ffffff08 72px)}
+.vw-art-inner{position:relative}
+.vw-art-title{font-size:30px;line-height:1.2;letter-spacing:-.03em;font-weight:650;margin-bottom:8px}
+.vw-art-title span{color:#e5c991}
+.vw-art-sub{color:#c4d3de;font-size:14px;margin-bottom:25px}
+.vw-art-path{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr);align-items:stretch;gap:8px}
+.vw-art-column{min-width:0;border:1px solid #ffffff26;background:#ffffff0a;padding:17px 14px}
+.vw-art-column>strong{display:block;color:#e8d09e;font-size:13px;letter-spacing:.06em;margin-bottom:12px}
+.vw-art-item{border-top:1px solid #ffffff20;padding:10px 0;display:block;font-size:15px;line-height:1.5;color:#fff}
+.vw-art-item:last-child{padding-bottom:2px}
+.vw-art-link{display:grid;place-items:center;color:#e8d09e;font-size:23px}
+.vw-art-access{display:flex;gap:12px;align-items:center;justify-content:center;border:1px solid #d2b97b65;background:#d2b97b12;margin-top:15px;padding:11px 12px;color:#f0dfbc;font-size:15px;font-weight:600;text-align:center}
+.vw-art-access::before{content:"";width:8px;height:8px;background:#d9bd81;border-radius:50%;flex:0 0 8px}
+.vw-art-foot{margin-top:13px;font-size:12px;color:#a6bac9;text-align:right}
+.vw-audiences{background:#fff}
+.vw-audiences .vw-section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:25px}
+.vw-section-head>p{max-width:510px;margin:0;font-size:16px}
+.vw-audience-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.vw-role{border:1px solid var(--vw-border);background:#fff;min-width:0}
+.vw-role-head{background:#f6f3ed;padding:25px 28px;border-bottom:1px solid #e4ddd1}
+.vw-role:nth-child(2) .vw-role-head{background:#f0f4f6;border-color:#e0e6eb}
+.vw-role-head .vw-role-en{font-size:13px;letter-spacing:.09em;font-weight:700;color:var(--vw-gold);margin:0 0 7px}
+.vw-role:nth-child(2) .vw-role-en{color:#476680}
+.vw-role-head h3{font-size:25px;margin:0 0 8px}
+.vw-role-head>p:last-child{margin:0;font-size:16px}
+.vw-feature-list{margin:0;padding:8px 28px 14px;list-style:none}
+.vw-feature-list li{padding:15px 0;border-bottom:1px solid #e9ebed;display:grid;grid-template-columns:10px minmax(0,1fr);gap:13px;align-items:start}
+.vw-feature-list li:last-child{border:0}
+.vw-feature-list li::before{content:"";margin-top:9px;width:7px;height:7px;background:#b49760;border-radius:50%}
+.vw-role:nth-child(2) .vw-feature-list li::before{background:#668296}
+.vw-feature-list b{display:block;font-size:17px;line-height:1.45;margin-bottom:4px}
+.vw-feature-list span{display:block;font-size:15px;line-height:1.65;color:#455361}
+.vw-access{background:#f6f7f8}
+.vw-access-intro{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:end;margin-bottom:26px}
+.vw-access-intro p{margin:0;font-size:16px}
+.vw-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:0}
+.vw-flow li{position:relative;background:#fff;border:1px solid #e0e4e8;padding:18px 18px 19px;min-width:0}
+.vw-flow li:not(:last-child)::after{content:"→";position:absolute;right:-15px;top:26px;font-size:18px;line-height:1;width:20px;text-align:center;color:#8c6b3b;background:#f6f7f8;z-index:1}
+.vw-flow strong{display:block;color:#8c6b3b;font-size:13px;margin-bottom:7px}
+.vw-flow b{display:block;font-size:17px;margin-bottom:6px}
+.vw-flow span{display:block;font-size:14px;line-height:1.65;color:#455361}
+.vw-launch .vw-final{background:#fff;display:flex;justify-content:space-between;align-items:center;gap:26px;padding-top:42px;padding-bottom:42px}
+.vw-final h2{font-size:28px}
+.vw-final p{margin:0}
+.vw-final a{flex-shrink:0}
+@media(max-width:1050px){.vw-launch .vw-hero{gap:30px}.vw-hero-art{padding:22px}.vw-art-column{padding:14px 10px}.vw-art-path{grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr);gap:5px}}
+@media(max-width:760px){.vw-launch>section{padding:36px 5vw}.vw-launch .vw-hero{grid-template-columns:1fr;gap:28px;padding-top:35px;padding-bottom:36px}.vw-hero-logo{width:220px;margin-bottom:15px}.vw-launch h1{font-size:36px}.vw-hero-text>p:not(.eyebrow){font-size:16px}.vw-audiences .vw-section-head,.vw-launch .vw-final{display:block}.vw-section-head>p{margin-top:10px}.vw-audience-grid,.vw-access-intro{grid-template-columns:1fr;gap:18px}.vw-role-head{padding:20px}.vw-feature-list{padding:6px 20px 10px}.vw-flow{grid-template-columns:1fr 1fr;gap:10px}.vw-flow li:nth-child(2)::after{content:none}.vw-final a{margin-top:20px}.vw-art-title{font-size:26px}.vw-art-item{font-size:14px}.vw-art-column>strong{font-size:12px}.vw-art-access{font-size:14px}.vw-art-foot{font-size:11px}}
+@media(max-width:370px){.vw-launch h1{font-size:31px}.vw-hero-art{padding:16px}.vw-art-column{padding:12px 8px}.vw-flow li{padding:14px 12px}}
+
+
+.vw-launch .vw-hero{grid-template-columns:1fr 1.05fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:64px}
+.vw-launch .vw-hero h1{font-size:clamp(35px,3.7vw,51px);margin:18px 0 20px}
+.vw-hero-text>p:not(.eyebrow){font-size:17px;max-width:550px}
+.vw-hero-art{padding:30px 28px 26px}
+.vw-art-title{font-size:26px;margin-bottom:10px}
+.vw-art-sub{font-size:15px;margin-bottom:22px;line-height:1.5}
+.vw-problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vw-problem{min-width:0;border:1px solid #e9edf02c;background:#ffffff0b;padding:19px 16px}
+.vw-problem .vw-problem-type{display:block;font-size:12px;font-weight:700;letter-spacing:.07em;color:#ead2a4;margin:0 0 7px}
+.vw-problem h3{font-size:21px;color:#fff;margin:0 0 14px}
+.vw-problem ul{list-style:none;margin:0;padding:0}
+.vw-problem li{color:#e1e8ee;line-height:1.58;font-size:15px;padding:11px 0;min-height:72px;border-top:1px solid #ffffff24}
+.vw-problem li:last-child{padding-bottom:0}
+.vw-art-summary{margin:19px 0 0;border-top:1px solid #dec79455;padding-top:14px;color:#ead2a4;font-size:15px;line-height:1.5;text-align:center;font-weight:600}
+.vw-solutions{background:#fff}
+.vw-solutions .vw-section-head{display:block;margin-bottom:26px}
+.vw-solutions .vw-section-head p:last-child{max-width:760px;margin:0;font-size:16px}
+.vw-pillar-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.vw-pillar{border-top:3px solid #b49760;background:#f6f7f8;padding:25px 24px 24px;min-width:0;display:flex;flex-direction:column}
+.vw-pillar:nth-child(2){border-color:#6d8a9d}
+.vw-pillar:nth-child(3){background:#f8f5ef}
+.vw-pillar-en{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;color:#8c6b3b;margin-bottom:10px}
+.vw-pillar:nth-child(2) .vw-pillar-en{color:#486479}
+.vw-pillar h3{font-size:23px;line-height:1.4;margin:0 0 10px}
+.vw-pillar p{font-size:16px;margin:0 0 16px;line-height:1.7}
+.vw-pillar .vw-pillar-keywords{display:block;color:#576774;margin-top:auto;padding-top:13px;border-top:1px solid #dfe3e6;font-size:14px;line-height:1.8}
+.vw-partnership{background:#f7f7f5;display:grid;grid-template-columns:0.88fr 1.12fr;gap:42px;align-items:center}
+.vw-partnership-image{margin:0;overflow:hidden;height:315px;background:#142a3e}
+.vw-partnership-image img{width:100%;height:100%;object-fit:cover;object-position:center 46%}
+.vw-partnership-copy h2{font-size:clamp(27px,2.9vw,37px);line-height:1.3;margin:0 0 13px}
+.vw-partnership-copy p{font-size:16px;margin:0 0 18px}
+.vw-advice-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.vw-advice-list li{position:relative;padding:0 0 0 17px;font-size:15px;color:#344b5e;line-height:1.65}
+.vw-advice-list li:before{content:"";position:absolute;top:.7em;left:0;width:6px;height:6px;background:#b49760;border-radius:50%}
+.vw-advice-list b{font-weight:700;color:#142a3e}
+.vw-partnership-copy .vw-expert-note{font-size:13px;color:#5f6d79;margin:17px 0 0}
+@media(max-width:1050px){.vw-launch .vw-hero{gap:30px}.vw-hero-art{padding:23px 20px}.vw-problem{padding:16px 12px}.vw-pillar{padding:22px 18px}.vw-partnership{gap:26px}}
+@media(max-width:760px){.vw-launch .vw-hero{grid-template-columns:1fr;gap:28px;padding:35px 5vw 36px}.vw-launch .vw-hero h1{font-size:36px}.vw-hero-text>p:not(.eyebrow){font-size:16px}.vw-problem{padding:16px 12px}.vw-problem h3{font-size:18px}.vw-problem li{font-size:14px}.vw-art-title{font-size:24px}.vw-art-sub,.vw-art-summary{font-size:14px}.vw-pillar-grid,.vw-partnership{grid-template-columns:1fr;gap:17px}.vw-partnership-image{height:230px}.vw-partnership-copy h2{font-size:28px}.vw-pillar h3{font-size:21px}}
+@media(max-width:540px){.vw-problem-grid{grid-template-columns:1fr}.vw-problem li{min-height:0}.vw-launch .vw-hero h1{font-size:33px}}
+
+</style></head><body><header class="nav inner-nav"><a class="brand" href="index.html"><img alt="LUCEN INVEST" src="assets/lucen_logo_v14_light.png"/></a><nav><a href="about.html">ABOUT</a><a href="business.html">BUSINESS</a><a aria-current="page" href="vwheel.html">V-WHEEL</a><a href="portfolio.html">PORTFOLIO</a><a href="leadership.html">TEAM</a><a href="newsroom.html">NEWSROOM</a><a href="contact.html">CONTACT</a></nav><a class="nav-contact" href="contact.html">CONTACT →</a></header>
+<main class="inner-page vw-launch">
+  <section class="vw-hero" aria-labelledby="vw-title">
+    <div class="vw-hero-text">
+      <img class="vw-hero-logo" src="assets/vwheel_logo_v28_light.png" alt="V-Wheel · AI Driven Value Flywheel"/>
+      <p class="eyebrow">AI-POWERED BUSINESS GROWTH PLATFORM</p>
+      <h1 id="vw-title">기업의 성장과 투자,<br/>새로운 해법을 찾다.</h1>
+      <p>스타트업의 경영관리와 투자 유치부터 전문투자기관의 기업 발굴과 검토까지. <span style="white-space:nowrap">V-Wheel</span>은 AI와 루센인베스트 전문가의 역량을 결합한 기업성장 및 투자 플랫폼입니다.</p>
+      <a class="vw-btn" href="https://www.v-wheel.com/" target="_blank" rel="noopener noreferrer">V-Wheel 서비스 바로가기 <span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+    <div class="vw-hero-art" aria-label="스타트업과 전문투자기관이 겪는 주요 과제">
+      <div class="vw-art-inner">
+        <div class="vw-art-title">Challenges <span>We Solve.</span></div>
+        <div class="vw-art-sub">스타트업과 전문투자기관이 마주하는 현실</div>
+        <div class="vw-problem-grid">
+          <article class="vw-problem">
+            <span class="vw-problem-type">FOR STARTUPS</span>
+            <h3>스타트업</h3>
+            <ul>
+              <li>재무·주주관리 등 경영 기반 부족</li>
+              <li>IR 작성과 기업가치 산정의 어려움</li>
+              <li>경영과 성장에 필요한 전문가 연결 부족</li>
+            </ul>
+          </article>
+          <article class="vw-problem">
+            <span class="vw-problem-type">FOR INVESTORS</span>
+            <h3>전문투자기관</h3>
+            <ul>
+              <li>유망기업 발굴과 기업 정보 확보의 어려움</li>
+              <li>기업별 자료 형식 차이와 반복 검토</li>
+              <li>투자 이후 기업 현황 및 사후관리 부담</li>
+            </ul>
+          </article>
+        </div>
+        <div class="vw-art-summary">V-Wheel은 기업의 성장과 투자기관의 의사결정을 연결합니다.</div>
+      </div>
+    </div>
+  </section>
+  <section class="vw-solutions" aria-labelledby="vw-solutions-title">
+    <header class="vw-section-head">
+      <p class="eyebrow">OUR SOLUTION</p>
+      <h2 id="vw-solutions-title">AI, 경영관리 그리고 전문가의 결합</h2>
+      <p>기업과 투자기관이 각자의 역할에 집중할 수 있도록 데이터 기반 분석과 실질적인 성장 지원을 연결합니다.</p>
+    </header>
+    <div class="vw-pillar-grid">
+      <article class="vw-pillar">
+        <span class="vw-pillar-en">AI INTELLIGENCE</span>
+        <h3>AI 기반 분석</h3>
+        <p>기업 데이터를 구조화하고 투자 유치 준비, 기업가치 분석과 투자 검토에 필요한 정보를 제공합니다.</p>
+        <span class="vw-pillar-keywords">IR 진단 · Value-Band · 딜 탐색</span>
+      </article>
+      <article class="vw-pillar">
+        <span class="vw-pillar-en">BUSINESS MANAGEMENT</span>
+        <h3>기업 경영관리</h3>
+        <p>기업이 갖춰야 할 기초적인 경영 정보를 체계적으로 관리하고 투자 이후에도 기업의 현황을 지속적으로 살필 수 있도록 지원합니다.</p>
+        <span class="vw-pillar-keywords">재무·주주관리 · 데이터룸 · 포트폴리오 관리</span>
+      </article>
+      <article class="vw-pillar">
+        <span class="vw-pillar-en">EXPERT NETWORK</span>
+        <h3>전문가 연결</h3>
+        <p>AI만으로 해결하기 어려운 기업의 성장 과제에 대해 루센인베스트의 전문가와 연결합니다.</p>
+        <span class="vw-pillar-keywords">전문가 네트워크 · 경험 공유 · 성장 정보</span>
+      </article>
+    </div>
+  </section>
+  <section class="vw-partnership" aria-labelledby="vw-partnership-title">
+    <figure class="vw-partnership-image"><img src="assets/vwheel_growth_meeting_v12.webp" alt="기업 성장에 관해 자연스럽게 논의하는 전문가와 스타트업 관계자의 예시 이미지"/></figure>
+    <div class="vw-partnership-copy">
+      <p class="eyebrow">BEYOND AI. TOGETHER FOR GROWTH.</p>
+      <h2 id="vw-partnership-title">AI를 넘어,<br/>기업의 성장에 함께합니다.</h2>
+      <p>V-Wheel은 단순한 분석 도구에 머물지 않습니다. 기업의 성장 단계와 필요에 따라 루센인베스트의 자본시장·투자·경영 전문가와 연결합니다.</p>
+      <ul class="vw-advice-list">
+        <li><b>경영 기반 강화</b> — 재무·주주관리, 지배구조 및 내부통제</li>
+        <li><b>기업 성장</b> — 기업가치 제고와 투자 유치 준비</li>
+        <li><b>자본시장 이해</b> — IPO·M&A 등 성장 단계별 정보와 경험</li>
+      </ul>
+      
+    </div>
+  </section>
+  <section class="vw-final" aria-labelledby="vw-start-title">
+    <div><h2 id="vw-start-title">V-Wheel에서 해법을 찾아보세요.</h2><p>스타트업과 전문투자기관을 위한 AI 기반 기업성장 및 투자 플랫폼.</p></div>
+    <a class="vw-btn" href="https://www.v-wheel.com/" target="_blank" rel="noopener noreferrer">V-Wheel 서비스 바로가기 <span class="arrow" aria-hidden="true">↗</span></a>
+  </section>
 </main><footer class="site-footer"><div class="footer-brand"><img alt="LUCEN INVEST" src="assets/lucen_logo_v14_light.png"/></div><div class="footer-contact">
 <strong>LUCEN INVEST CO., LTD.</strong>
 <span>경기도 고양시 덕양구 으뜸로110, 힐스테이트에코덕은 102동 1002호</span>
